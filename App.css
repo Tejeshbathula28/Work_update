@@ -1,0 +1,119 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+div {
+  padding: 20px;
+}
+
+/* Form Styling */
+.form {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  background: #f4f6f8;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs & Select */
+.form select,
+.form input,
+.form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus Effect */
+.form select:focus,
+.form input:focus,
+.form textarea:focus {
+  border-color: #007bff;
+}
+
+/* Button */
+.form button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: #0056b3;
+}
+
+/* Table Styling */
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+table th {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+}
+
+/* Table Cells */
+table td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+/* Alternate Row Color */
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* Buttons inside table */
+table button {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Edit Button */
+table button:nth-child(1) {
+  background: #ffc107;
+  color: #000;
+}
+
+/* Delete Button */
+table button:nth-child(2) {
+  background: #dc3545;
+  color: white;
+}
+
+/* Complete Button */
+table button:nth-child(3) {
+  background: #28a745;
+  color: white;
+}
+
+/* Hover Effects */
+table button:hover {
+  opacity: 0.8;
+}
